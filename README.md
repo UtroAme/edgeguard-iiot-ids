@@ -7,8 +7,8 @@
 | Member | Role |
 |---|---|
 | Zhazykbayeva Tomiris | Problem definition, modeling and evaluation, results, README, final report |
-| Full name | Dataset description, data preprocessing |
-| Full name | Exploratory data analysis, feature engineering, presentation |
+| Sapuanov Asset | Dataset description, data preprocessing |
+| Sainov Shadiyar | Exploratory data analysis, feature engineering, presentation |
 
 ## Course Project Objective
 
